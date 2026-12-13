@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why Study: tools, installs and links</title>
+<meta name="claude:search" content="Home site of the Why Study science channel. Every tool from the videos gets its own page with a one-command installer for Windows, Mac and Linux, free data links, a first-project checklist, video chapters and sources. Dark night-blue site with sun-yellow accents and a gene network drawing.">
+<meta name="description" content="Why Study: one tool, one video. One-command installers, free data and sources for every tool from the channel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e1a33;--band:#14244a;--ink:#eef2fb;--dim:#a9b6d3;--sun:#ffc83d;--line:#24375f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+a{color:var(--sun)}
+.w{max-width:1100px;margin:0 auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 20px;max-width:1100px;margin:0 auto}
+.logo{font-weight:700;font-size:22px;color:var(--ink);text-decoration:none}.logo span{color:var(--sun)}
+.top nav{display:flex;gap:18px;flex-wrap:wrap}.top nav a{color:var(--dim);text-decoration:none}.top nav a:hover,.top nav a[aria-current]{color:var(--sun)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center;padding:28px 0 36px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+.tag{color:var(--sun);font-weight:500;margin:0 0 8px}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 16px}
+h2{font-size:30px;line-height:1.1;margin:0 0 18px}
+h3{margin:4px 0 4px;font-size:21px}
+.lead{color:var(--dim);max-width:60ch;margin:0 0 20px}
+.btn{display:inline-flex;align-items:center;background:var(--sun);color:#0e1a33;font-weight:700;padding:10px 20px;border-radius:999px;text-decoration:none;min-height:44px}
+svg.net{width:100%;height:auto}
+section{padding:44px 0}section.b{background:var(--band)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}
+.card{display:block;background:#081226;border-radius:14px;padding:22px;text-decoration:none;color:var(--ink);border-top:6px solid var(--c)}
+.card small{color:var(--sun);font-weight:500}.card p{color:var(--dim);margin:6px 0 0}
+.card.next{border-top-color:var(--line);border-style:dashed;border-width:2px;background:transparent}
+.os{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.os button{font:500 16px Jost,sans-serif;background:#081226;color:var(--ink);border:2px solid var(--line);border-radius:999px;padding:0 18px;min-height:44px;cursor:pointer}
+.os button[aria-pressed=true]{background:var(--sun);color:#0e1a33;border-color:var(--sun)}
+.code{position:relative;background:#081226;border:1px solid var(--line);border-radius:12px;margin:8px 0}
+.code pre{margin:0;padding:16px 96px 16px 16px;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace;color:#d8e4ff;white-space:pre-wrap;word-break:break-all}
+.code button{position:absolute;top:8px;right:8px;font:500 15px Jost,sans-serif;background:var(--sun);color:#0e1a33;border:0;border-radius:8px;padding:0 14px;min-height:44px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.how{color:var(--dim);margin:6px 0 0}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.links a{display:block;background:#081226;border-radius:12px;padding:18px;text-decoration:none;color:var(--ink);border-left:6px solid var(--c)}
+.links b{display:block;font-size:19px;margin-bottom:4px}.links span{color:var(--dim);font-size:15px}
+ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+ol.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center}
+.n{width:44px;height:44px;border-radius:50%;background:var(--sun);color:#0e1a33;font-weight:700;font-size:20px;display:grid;place-items:center}
+.ch{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.ch li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px}.ch time{color:var(--sun);font-weight:700}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.src li{margin-bottom:8px;color:var(--dim)}.src b{color:var(--ink);font-weight:500}
+.tip{background:#2a2410;border-left:6px solid var(--sun);padding:12px 16px;border-radius:8px;margin-top:16px}
+footer{padding:36px 20px 48px;color:var(--dim);max-width:1100px;margin:0 auto}
+</style>
+</head>
+<body>
+<header class="top"><a class="logo" href="#">Why <span>Study</span></a><nav id="nav"></nav></header>
+<main id="app"></main>
+<footer>Why Study: why we study it, where it's used, and how to use it in real life. One tool, one video. Tell us in the YouTube comments which tool to break down next.</footer>
+
+<script>
+{
+const REPO='https://github.com/thekcverse/why-study';
+const RAW='https://raw.githubusercontent.com/thekcverse/why-study/main';
+
+// ===== Add a new episode: copy the wgcna object, change the fields, and add tools/<id>/install.R =====
+const TOOLS=[{
+ id:'wgcna', ep:1, name:'WGCNA', color:'#5b8cff',
+ title:'Find hidden gene teams',
+ blurb:'Weighted gene co-expression network analysis: groups thousands of genes into teams that rise and fall together, then links each team to a disease or trait.',
+ video:'', // paste the YouTube link here after upload
+ links:[
+  ['NCBI GEO','Thousands of free gene expression datasets. Pick one with 20+ samples and a clear trait, like disease vs healthy.','https://www.ncbi.nlm.nih.gov/geo/','#5b8cff'],
+  ['WGCNA on CRAN','The package page, reference manual and version history.','https://cran.r-project.org/package=WGCNA','#ffc83d'],
+  ['hdWGCNA','WGCNA for single-cell data: find gene teams inside one cell type.','https://smorabit.github.io/hdWGCNA/','#3fc6b8'],
+  ['Bioconductor install help','Fixes for the most common package install problems.','https://bioconductor.org/install/','#ff6f61']],
+ project:['Choose your soft-threshold power','Build the network and find modules','Calculate the module eigengenes','Make the module-trait heatmap','Find the hub genes in the strongest module, look them up, and ask: does this team make biological sense?'],
+ chapters:[['0:00','The autism brain mystery'],['1:01','The big idea: genes work in teams'],['1:45','Level 1, Beginner: genes in friend groups'],['2:24','Level 2, BSc: from 20,000 tests to a few teams'],['3:30','Level 3, MSc: the five steps of WGCNA'],['4:54','Level 4, PhD: linking gene teams to traits'],['6:11','Level 5, Scientist: where WGCNA mattered'],['7:29','How to start your first project'],['8:21','Why study WGCNA?']],
+ sources:[['Zhang & Horvath (2005)','Stat Appl Genet Mol Biol 4:17. The WGCNA method.'],['Langfelder & Horvath (2008)','BMC Bioinformatics 9:559. The WGCNA R package.'],['Voineagu et al. (2011)','Nature 474:380. Autism brain co-expression modules.'],['Langfelder et al. (2011)','PLoS Comput Biol 7:e1001057. Module preservation.'],['Morabito et al. (2023)','Cell Reports Methods 3:100498. hdWGCNA.'],['Langfelder & Horvath','WGCNA FAQ. Sample-size advice.']],
+ check:'library(WGCNA)'
+}];
+
+const OS={
+ win:['Windows','Open PowerShell (Start menu, type PowerShell), paste, press Enter.',id=>`& ([scriptblock]::Create((irm ${RAW}/install.ps1))) ${id}`],
+ mac:['Mac','Open Terminal (Cmd+Space, type Terminal), paste, press Enter.',id=>`curl -fsSL ${RAW}/install.sh | bash -s ${id}`],
+ lin:['Linux','Open a terminal, paste, press Enter.',id=>`curl -fsSL ${RAW}/install.sh | bash -s ${id}`],
+ r:['Already have R','Paste into the RStudio or R console.',id=>`source("${RAW}/tools/${id}/install.R")`]};
+let os=/Win/.test(navigator.userAgent)?'win':/Mac/.test(navigator.userAgent)?'mac':'lin';
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+function net(seed){
+ const C=['#5b8cff','#3fc6b8','#ff6f61'],ctr=[[120,110],[360,100],[240,250]],N=[];let s=seed;const r=()=>(s=(s*9301+49297)%233280)/233280;
+ ctr.forEach(([cx,cy],m)=>{for(let i=0;i<7;i++){const a=i/7*6.283+r(),d=i?40+r()*35:0;N.push({x:cx+Math.cos(a)*d,y:cy+Math.sin(a)*d,m,hub:!i})}});
+ let e='';N.forEach((a,i)=>N.forEach((b,j)=>{if(j<=i)return;if(a.m===b.m&&(a.hub||b.hub||r()<.25))e+=`<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="${C[a.m]}" opacity=".55"/>`;else if(a.hub&&b.hub)e+=`<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="#24375f" stroke-dasharray="4 8"/>`}));
+ const n=N.map(n=>n.hub?`<circle cx="${n.x}" cy="${n.y}" r="24" fill="none" stroke="#ffc83d" stroke-width="3" opacity=".5"/><circle cx="${n.x}" cy="${n.y}" r="15" fill="${n.m===0?'#ffc83d':C[n.m]}"/>`:`<circle cx="${n.x}" cy="${n.y}" r="9" fill="${C[n.m]}"/>`).join('');
+ return `<svg class="net" viewBox="0 0 480 340" role="img" aria-label="A gene network split into coloured teams with sun-yellow hub genes"><g stroke-width="3" stroke-linecap="round">${e}</g>${n}</svg>`;
+}
+
+function home(){
+ return `<div class="w hero"><div><p class="tag">One tool, one video</p><h1>Every tool from Why Study, ready to install</h1>
+ <p class="lead">Each episode teaches one science tool from beginner to PhD level. Here you get its one-command installer, free data to practise on, and the sources behind the video.</p>
+ <a class="btn" href="#${TOOLS[TOOLS.length-1].id}">Latest: ${esc(TOOLS[TOOLS.length-1].name)}</a></div>${net(7)}</div>
+ <section class="b"><div class="w"><h2>Tools</h2><div class="cards">
+ ${TOOLS.map(t=>`<a class="card" href="#${t.id}" style="--c:${t.color}"><small>Episode ${t.ep}</small><h3>${esc(t.name)}: ${esc(t.title)}</h3><p>${esc(t.blurb)}</p></a>`).join('')}
+ <div class="card next"><small>Next episode</small><h3>You choose</h3><p>Comment on YouTube which tool we should break down next.</p></div>
+ </div></div></section>`;
+}
+
+function install(t){
+ const [label,how,cmd]=OS[os];
+ return `<div class="os" role="group" aria-label="Your system">${Object.entries(OS).map(([k,v])=>`<button data-os="${k}" aria-pressed="${k===os}">${v[0]}</button>`).join('')}</div>
+ <div class="code"><pre id="cmd">${esc(cmd(t.id))}</pre><button data-copy="cmd">Copy</button></div>
+ <p class="how">${how} It installs R if you don't have it, then ${esc(t.name)} and everything it needs. The first run can take 5 to 20 minutes.</p>
+ <p class="how">Then check it works in R: <code>${esc(t.check)}</code></p>
+ <p class="tip">Want to read the script before running it? It's all open: <a href="${REPO}">${REPO.replace('https://','')}</a></p>`;
+}
+
+function tool(t){
+ return `<div class="w hero"><div><p class="tag">Why Study · Episode ${t.ep}</p><h1>${esc(t.name)}: ${esc(t.title)}</h1><p class="lead">${esc(t.blurb)}</p>
+ ${t.video?`<a class="btn" href="${esc(t.video)}">Watch the video</a>`:''}</div>${net(t.ep*13+7)}</div>
+ <section class="b" id="install"><div class="w"><h2>Install in one command</h2><div id="inst">${install(t)}</div></div></section>
+ <section><div class="w"><h2>Free data and help</h2><div class="links">${t.links.map(([a,d,u,c])=>`<a href="${esc(u)}" style="--c:${c}"><b>${esc(a)}</b><span>${esc(d)}</span></a>`).join('')}</div></div></section>
+ <section class="b"><div class="w two"><div><h2>Your first project</h2><ol class="steps">${t.project.map((p,i)=>`<li><span class="n">${i+1}</span><span>${esc(p)}</span></li>`).join('')}</ol></div>
+ <div><h2>Video chapters</h2><ul class="ch">${t.chapters.map(([a,b])=>`<li><time>${a}</time><span>${esc(b)}</span></li>`).join('')}</ul></div></div></section>
+ <section><div class="w"><h2>Sources</h2><ul class="src">${t.sources.map(([a,b])=>`<li><b>${esc(a)}</b>, ${esc(b)}</li>`).join('')}</ul></div></section>`;
+}
+
+function route(){
+ const id=location.hash.slice(1),t=TOOLS.find(x=>x.id===id);
+ $('app').innerHTML=t?tool(t):home();
+ $('nav').innerHTML=`<a href="#" ${t?'':'aria-current="page"'}>All tools</a>`+TOOLS.map(x=>`<a href="#${x.id}" ${x===t?'aria-current="page"':''}>${esc(x.name)}</a>`).join('');
+ document.title=t?`${t.name} install guide · Why Study`:'Why Study: tools, installs and links';
+ if(!t||id) scrollTo(0,0);
+}
+addEventListener('hashchange',route);
+document.addEventListener('click',async e=>{
+ const o=e.target.closest('[data-os]');
+ if(o){os=o.dataset.os;const t=TOOLS.find(x=>x.id===location.hash.slice(1));if(t)$('inst').innerHTML=install(t);return}
+ const b=e.target.closest('[data-copy]');
+ if(b){const el=$(b.dataset.copy);try{await navigator.clipboard.writeText(el.textContent);b.textContent='Copied'}catch(_){const g=document.createRange();g.selectNodeContents(el);getSelection().removeAllRanges();getSelection().addRange(g);b.textContent='Selected'}setTimeout(()=>b.textContent='Copy',1600)}
+});
+route();
+}
+</script>
+</body>
+</html>
