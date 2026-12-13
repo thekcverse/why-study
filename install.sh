@@ -29,8 +29,8 @@ install_r_mac(){
 install_r_linux(){
   say "Installing R (your password may be asked)"
   if command -v apt-get >/dev/null; then
-    $SUDO apt-get update -y && $SUDO DEBIAN_FRONTEND=noninteractive apt-get install -y r-base r-base-dev build-essential libcurl4-openssl-dev libssl-dev libxml2-dev
-  elif command -v dnf >/dev/null; then $SUDO dnf install -y R
+    $SUDO apt-get update -y && $SUDO DEBIAN_FRONTEND=noninteractive apt-get install -y r-base r-base-dev build-essential gfortran libcurl4-openssl-dev libssl-dev libxml2-dev libuv1-dev libfontconfig1-dev libfreetype6-dev libharfbuzz-dev libfribidi-dev libpng-dev libjpeg-dev libtiff-dev libicu-dev zlib1g-dev
+  elif command -v dnf >/dev/null; then $SUDO dnf install -y R libcurl-devel openssl-devel libxml2-devel libuv-devel fontconfig-devel freetype-devel harfbuzz-devel fribidi-devel libpng-devel libjpeg-turbo-devel libtiff-devel
   elif command -v yum >/dev/null; then $SUDO yum install -y epel-release && $SUDO yum install -y R
   elif command -v pacman >/dev/null; then $SUDO pacman -Sy --noconfirm r gcc-fortran
   elif command -v zypper >/dev/null; then $SUDO zypper install -y R-base R-base-devel
